@@ -1,6 +1,6 @@
 <h1>Hola, soy Facundo 👋</h1>
 
-**Desarrollador Full Stack · .NET · Angular · IA y automatización de procesos**
+**Desarrollador Full Stack · .NET · Angular · IA y automatización de procesos**<br>
 Montevideo, Uruguay · [LinkedIn](https://www.linkedin.com/in/facundo-lopez-b91567201/)
 
 Hace casi 5 años que desarrollo aplicaciones web y mobile con **.NET y Angular**. Me gusta tanto el frontend (interfaces rápidas, cuidadas y responsive) como el backend (APIs y bases de datos ordenadas).
@@ -11,13 +11,11 @@ Hace casi 5 años que desarrollo aplicaciones web y mobile con **.NET y Angular*
 
 ## 🛠️ Con qué trabajo
 
-| | |
-|---|---|
-| **Frontend y mobile** | Angular · TypeScript · JavaScript · HTML5 / SCSS · Tailwind CSS · Ionic |
-| **Backend** | C# · .NET · ASP.NET Core · Entity Framework Core · APIs REST |
-| **Datos** | PostgreSQL · SQL · MySQL |
-| **IA y automatización** | Agentes de IA · Integraciones con LLMs · Automatización de flujos · Integraciones con ERP |
-| **Herramientas** | Git · GitHub Actions · Docker · Scrum |
+- **Frontend y mobile:** Angular · TypeScript · JavaScript · HTML5 / SCSS · Tailwind CSS · Ionic
+- **Backend:** C# · .NET · ASP.NET Core · Entity Framework Core · APIs REST
+- **Datos:** PostgreSQL · SQL · MySQL
+- **IA y automatización:** Agentes de IA · Integraciones con LLMs · Automatización de flujos · Integraciones con ERP
+- **Herramientas:** Git · GitHub Actions · Docker · Scrum
 
 ## 🚀 En qué ando
 
@@ -37,7 +35,7 @@ Estos repositorios son privados por ahora. Si te interesa alguno, escribime y te
 
 ## 📫 Hablemos
 
-Si tenés un proceso que se hace a mano y no debería, o un puesto donde pueda sumar:
+Si tenés un proceso que se hace a mano y no debería, o un puesto donde pueda sumar:<br>
 [LinkedIn](https://www.linkedin.com/in/facundo-lopez-b91567201/) · ✉️ facundolopez99@gmail.com
 
 ---
@@ -56,7 +54,7 @@ I've been building web and mobile applications with **.NET and Angular** for alm
 - **Isla de Monos:** online ordering site and backoffice for a handmade alfajores business.
 - **SportsAI:** an AI coach agent for amateur football players, with points computed by code using fixed rules.
 
-**Experience:** Balero Labs (Full Stack Developer, 2023 – present), Techie Talent and THESE (Junior Developer).
+**Experience:** Balero Labs (Full Stack Developer, 2023 – present), Techie Talent and THESE (Junior Developer).<br>
 **Education:** IT Analyst, Universidad ORT Uruguay.
 
 Let's talk on [LinkedIn](https://www.linkedin.com/in/facundo-lopez-b91567201/) or at facundolopez99@gmail.com.

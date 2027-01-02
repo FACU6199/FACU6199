@@ -1,6 +1,6 @@
 <h1>Hola, soy Facundo 👋</h1>
 
-**Desarrollador Full Stack · .NET · Angular · IA y automatización de procesos**<br>
+**Desarrollador Full Stack · .NET · Angular · Integraciones con IA y automatización**<br>
 Montevideo, Uruguay · [LinkedIn](https://www.linkedin.com/in/facundo-lopez-b91567201/)
 
 Hace casi 5 años que desarrollo aplicaciones web y mobile con **.NET y Angular**. Me gusta tanto el frontend (interfaces rápidas, cuidadas y responsive) como el backend (APIs y bases de datos ordenadas).
@@ -45,7 +45,7 @@ Si tenés un proceso que se hace a mano y no debería, o un puesto donde pueda s
 
 <br>
 
-**Full Stack Developer · .NET · Angular · AI & Process Automation**, based in Montevideo, Uruguay.
+**Full Stack Developer · .NET · Angular · AI Integrations & Automation**, based in Montevideo, Uruguay.
 
 I've been building web and mobile applications with **.NET and Angular** for almost 5 years, on both sides: polished, responsive interfaces and clean APIs and databases. Lately I focus on **AI and process automation**: spotting repetitive manual work, connecting systems and building tools that give that time back to the team. AI is part of my daily workflow, both for writing code and for designing those automations.
 
